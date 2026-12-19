@@ -1,26 +1,14 @@
 # Sugya
 
-Version publique du lecteur d’étude. Elle couvre Beitsa de 2a à 40b et Roch Hachana de 2a à 35a. Les deux extraits annotés sont accessibles depuis la bibliothèque.
+Lecteur d’étude de Beitsa, de 2a à 40b, et de Roch Hachana, de 2a à 35a. Le fac-similé est synchronisé avec le fil de discussion. La bibliothèque donne aussi accès aux graphes annotés de Beitsa 2a à 3a et de Roch Hachana 12a à 16b.
 
-## Publier avec GitHub Pages
+[Ouvrir Sugya](https://raphbellahs.github.io/sugya/)
 
-1. Créer un dépôt public, par exemple `sugya`.
-2. Ajouter les fichiers de ce dossier à la racine de la branche `main`. Le point d’entrée est `index.html`. Le fichier `.nojekyll` permet de servir le site directement.
-3. Dans **Settings → Pages**, choisir **Deploy from a branch**, puis **main** et **/(root)**. Enregistrer. L’adresse apparaît dans le même écran quand le déploiement est terminé.
+## Sources
 
-Seul le contenu de cette archive est destiné à la publication. Le prototype local `Sugya-Daf.html` contient les fac-similés et les coordonnées de Kvius.
+- **Pages imprimées.** Talmud Bavli, édition Wagshal (Moznaim), provenant de HebrewBooks.org (Society for the Preservation of Hebrew Books), via Shas.org et Kvius. Les repères de mise en page proviennent de Kvius. [Crédits de Kvius](https://kvius.com/credits) · [Conditions de l’édition imprimée](https://kvius.com/megillah/license)
+- **Texte vocalisé et traduction anglaise.** Talmud William Davidson, édition Koren Noé, avec le commentaire de Rabbi Adin Even-Israel Steinsaltz, via Sefaria. Sugya découpe les passages pour la lecture et ajoute des repères en français. [Édition et crédits](https://www.sefaria.org/william-davidson-talmud) · [Licence CC BY-NC](https://creativecommons.org/licenses/by-nc/4.0/)
 
-[Documentation GitHub Pages](https://docs.github.com/en/pages/getting-started-with-github-pages/configuring-a-publishing-source-for-your-github-pages-site)
+## Hébergement
 
-## Textes et fac-similés
-
-Le texte vocalisé et la traduction anglaise proviennent du Talmud William Davidson, édition Koren Noé, avec le commentaire de Rabbi Adin Even-Israel Steinsaltz, via Sefaria. Cette édition est distribuée sous licence Creative Commons Attribution – Pas d’utilisation commerciale. Sugya segmente et affiche le texte et ajoute des annotations en français. La reprise de lecture est conservée localement dans le navigateur.
-
-- [Édition William Davidson et crédits](https://www.sefaria.org/william-davidson-talmud)
-- [Licence CC BY-NC 4.0](https://creativecommons.org/licenses/by-nc/4.0/)
-- [Beitsa sur Sefaria](https://www.sefaria.org/Beitzah)
-- [Roch Hachana sur Sefaria](https://www.sefaria.org/Rosh_Hashanah)
-
-Les liens vers Kvius ouvrent le fac-similé chez Kvius. L’archive ne contient ni scans ni coordonnées de mise en page issus de Kvius. Les conditions affichées par Kvius pour les scans de l’édition Wagshal renvoient à la licence limitée de HebrewBooks. Elle prévoit la transmission gratuite de copies pour l’usage personnel avec conservation des crédits et remise du texte intégral de la licence. La republication en accès libre sur un autre site n’est pas expressément autorisée par ce texte. Avant d’intégrer les scans ou les coordonnées à une version publique, demander une confirmation écrite couvrant cet usage.
-
-[Licence des pages imprimées relayée par Kvius](https://kvius.com/megillah/license) · [Crédits de Kvius](https://kvius.com/credits)
+GitHub Pages sert `index.html` depuis la racine de la branche `main`. La reprise de lecture est conservée dans le navigateur.
