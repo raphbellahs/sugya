@@ -1,6 +1,6 @@
 # Sugya
 
-Lecteur d’étude de Beitsa, de 2a à 40b, et de Roch Hachana, de 2a à 35a. Le fac-similé est synchronisé avec le fil de discussion. La bibliothèque donne aussi accès aux graphes annotés de Beitsa 2a à 3a et de Roch Hachana 12a à 16b.
+Lecteur d’étude de Beitsa, de 2a à 40b, et de Roch Hachana, de 2a à 35a. Le fac-similé est synchronisé avec le fil de discussion. Beitsa dispose d’un graphe du raisonnement sur les 78 faces. Les grandes étapes et leurs renvois sont annotés en français. Les passages intermédiaires restent accessibles sous leur discussion. La bibliothèque donne aussi accès aux graphes annotés de Beitsa 2a à 3a et de Roch Hachana 12a à 16b.
 
 [Ouvrir Sugya](https://raphbellahs.github.io/sugya/)
 
